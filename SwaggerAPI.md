@@ -11,3 +11,5 @@
 ### @EnableSwagger2 -> @EnableWebMvc
 - 3.0에선 이렇게 쓰자
 
+### SpringBoot 버전은 2.4.5 밑으로 사용
+
